@@ -314,7 +314,23 @@
  "lefort-tripel": [],
  "liefmans": [],
  "liefmans-peach": [],
+ "lindemans": [
+  [
+   "pecheresse lindemans, pêcheresse",
+   2.5
+  ],
+  [
+   "pécheresse lindemans",
+   2.5
+  ]
+ ],
  "lindemans-apple": [],
+ "lowlander": [
+  [
+   "lowlander ginger and lime leaf lowlander",
+   2.5
+  ]
+ ],
  "lowlander-witbier": [],
  "maisel-s": [],
  "maisel-s-weisse": [],
@@ -377,6 +393,8 @@
  "peroni-nastro": [],
  "rodenbach": [],
  "rodenbach-fruitage": [],
+ "sancti": [],
+ "sancti-adalberti": [],
  "st": [],
  "st-pierre": [],
  "strong": [],
