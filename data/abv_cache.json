@@ -345,6 +345,7 @@
  ],
  "oedipus-gaia": [],
  "oedipus-mannenliefde": [],
+ "oedipus-pais": [],
  "oedipus-thai": [],
  "paix": [],
  "paix-dieu": [],
@@ -395,7 +396,33 @@
  "rodenbach-fruitage": [],
  "sancti": [],
  "sancti-adalberti": [],
+ "scheldebrouwerij": [],
+ "schutters": [],
+ "sierra": [],
+ "sierra-nevada": [
+  [
+   "california ipa sierra nevada",
+   4.2
+  ],
+  [
+   "celebration fresh hop ipa sierra nevada",
+   6.8
+  ],
+  [
+   "tropical torpedo ipa sierra nevada",
+   6.7
+  ],
+  [
+   "celebration fresh hop ipa sierra nevada",
+   16.8
+  ],
+  [
+   "sierra nevada pils sierra nevada",
+   13.2
+  ]
+ ],
  "st": [],
+ "st-florent": [],
  "st-pierre": [],
  "strong": [],
  "strong-beer": [],
@@ -407,15 +434,21 @@
    6.0
   ]
  ],
+ "texels-blond": [],
  "texels-bock": [],
  "texels-springtij": [],
  "texels-tuunwal": [],
+ "texels-wit": [],
  "to": [],
  "to-l": [],
  "two": [],
  "two-chefs": [],
+ "ubr": [],
  "uiltje": [],
+ "uiltje-dikke": [],
  "uiltje-great": [],
+ "uiltje-ipa": [],
+ "uiltje-juicy": [],
  "val": [],
  "val-dieu": []
 }
