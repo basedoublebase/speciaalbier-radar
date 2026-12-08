@@ -5,7 +5,11 @@
  "arpus": [],
  "arpus-hopheart": [],
  "bavaria": [],
+ "bavaria-8": [],
  "bavaria-strong": [],
+ "berne": [],
+ "berne-abt": [],
+ "best": [],
  "best-bier": [],
  "brand": [],
  "brand-garage": [],
@@ -57,6 +61,9 @@
    11.76
   ]
  ],
+ "chimay": [],
+ "chimay-blond": [],
+ "chouffe-framboise": [],
  "crew": [],
  "crew-republic": [],
  "de": [],
@@ -398,7 +405,9 @@
  "sancti": [],
  "sancti-adalberti": [],
  "scheldebrouwerij": [],
+ "scheldebrouwerij-zeezuiper": [],
  "schutters": [],
+ "schutters-bier": [],
  "sierra": [],
  "sierra-nevada": [
   [
@@ -431,6 +440,8 @@
  ],
  "st-florent": [],
  "st-pierre": [],
+ "stadshaven": [],
+ "stadshaven-moray": [],
  "strong": [],
  "strong-beer": [],
  "t": [],
