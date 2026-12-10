@@ -52,6 +52,7 @@
   ]
  ],
  "brouwers-premium": [],
+ "bruut": [],
  "bud": [
   [
    "bud king of beet bud, bud king of beet",
@@ -64,12 +65,20 @@
  ],
  "chimay": [],
  "chimay-blond": [],
+ "chouffe": [
+  [
+   "chouffe lite 4% chouffe",
+   4.0
+  ]
+ ],
  "chouffe-framboise": [],
  "crew": [],
  "crew-republic": [],
  "de": [],
  "de-eeuwige": [],
  "de-klok": [],
+ "dors": [],
+ "dors-blond": [],
  "dutch": [],
  "dutch-bargain": [],
  "export": [
@@ -92,6 +101,8 @@
  ],
  "grolsch-weizenbock": [],
  "grolsch-winterbok": [],
+ "grutte": [],
+ "grutte-pier": [],
  "guilty": [],
  "guilty-monkey": [],
  "gulden": [],
@@ -112,14 +123,17 @@
  "holtland-bier": [],
  "jopen": [],
  "jopen-4": [],
+ "jopen-adriaan": [],
  "jopen-blond": [],
  "jopen-blurred": [],
+ "jopen-heavy": [],
  "jopen-hyper": [],
  "jopen-ipa": [],
  "jopen-ongelovige": [],
  "jopen-tripel": [],
  "kaapse": [],
  "kaapse-karel": [],
+ "kaapse-maria": [],
  "kasteel": [
   [
    "barista chocolate quad kasteel",
@@ -462,6 +476,7 @@
  "texels-wit": [],
  "to": [],
  "to-l": [],
+ "tripel-fourchette": [],
  "two": [],
  "two-chefs": [],
  "ubr": [],
