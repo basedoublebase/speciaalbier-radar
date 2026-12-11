@@ -53,6 +53,7 @@
  ],
  "brouwers-premium": [],
  "bruut": [],
+ "bruut-gajes": [],
  "bud": [
   [
    "bud king of beet bud, bud king of beet",
@@ -79,6 +80,7 @@
  "de-klok": [],
  "dors": [],
  "dors-blond": [],
+ "dors-ipa": [],
  "dutch": [],
  "dutch-bargain": [],
  "export": [
@@ -126,6 +128,7 @@
  "jopen-adriaan": [],
  "jopen-blond": [],
  "jopen-blurred": [],
+ "jopen-esma": [],
  "jopen-heavy": [],
  "jopen-hyper": [],
  "jopen-ipa": [],
@@ -146,6 +149,7 @@
  "kees-ipa": [],
  "kees-it-s": [],
  "kompaan": [],
+ "kompaan-bloedbroeder": [],
  "kompaan-maverick": [],
  "la": [],
  "la-chouffe": [
@@ -336,6 +340,7 @@
  ],
  "leffe-winterbier": [],
  "lefort": [],
+ "lefort-dubbel": [],
  "lefort-tripel": [],
  "liefmans": [],
  "liefmans-peach": [],
@@ -357,17 +362,25 @@
   ]
  ],
  "lowlander-witbier": [],
+ "lupulus": [
+  [
+   "lupulus lupulus",
+   8.5
+  ]
+ ],
  "maisel-s": [],
  "maisel-s-weisse": [],
  "moersleutel": [],
  "moersleutel-ipa": [],
  "moersleutel-motor": [],
+ "moersleutel-quadrupel": [],
  "oedipus": [
   [
    "mannenliefde oedipus",
    6.0
   ]
  ],
+ "oedipus-bride": [],
  "oedipus-gaia": [],
  "oedipus-mannenliefde": [],
  "oedipus-pais": [],
@@ -418,7 +431,10 @@
  ],
  "peroni-nastro": [],
  "rodenbach": [],
+ "rodenbach-alexander": [],
  "rodenbach-fruitage": [],
+ "rye": [],
+ "rye-river": [],
  "sancti": [],
  "sancti-adalberti": [],
  "scheldebrouwerij": [],
@@ -481,13 +497,18 @@
  "two-chefs": [],
  "ubr": [],
  "uiltje": [],
+ "uiltje-blond": [],
  "uiltje-dikke": [],
  "uiltje-great": [],
  "uiltje-ipa": [],
  "uiltje-juicy": [],
+ "uiltje-ouwe": [],
  "val": [],
  "val-dieu": [],
  "vandestreek": [],
  "vandestreek-ipa": [],
+ "vandestreek-turf": [],
+ "whiplash": [],
+ "whiplash-bone": [],
  "ywiec": []
 }
