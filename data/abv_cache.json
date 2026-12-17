@@ -138,6 +138,7 @@
  ],
  "holtland": [],
  "holtland-bier": [],
+ "irish": [],
  "irish-ipa": [],
  "jopen": [],
  "jopen-4": [],
@@ -408,6 +409,12 @@
  "oedipus-thai": [],
  "paix": [],
  "paix-dieu": [],
+ "patronus": [
+  [
+   "weissbier-radler grapefrucht patronus",
+   2.5
+  ]
+ ],
  "peroni": [
   [
    "peroni nastro azzureo gluten free peroni, nastro azzurro",
@@ -451,11 +458,23 @@
   ]
  ],
  "peroni-nastro": [],
+ "piraat": [],
+ "piraat-tripel": [],
  "rodenbach": [],
  "rodenbach-alexander": [],
  "rodenbach-fruitage": [],
  "rye": [],
  "rye-river": [],
+ "san-miguel": [
+  [
+   "san miguel san miguel",
+   5.4
+  ],
+  [
+   "san miguel cerveza san miguel",
+   5.0
+  ]
+ ],
  "sancti": [],
  "sancti-adalberti": [],
  "scheldebrouwerij": [],
