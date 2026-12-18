@@ -138,6 +138,8 @@
  ],
  "holtland": [],
  "holtland-bier": [],
+ "iers": [],
+ "iers-roodbier": [],
  "irish": [],
  "irish-ipa": [],
  "jopen": [],
@@ -515,8 +517,36 @@
  "st-pierre": [],
  "stadshaven": [],
  "stadshaven-moray": [],
+ "steam-brew": [
+  [
+   "steam brew steam brew",
+   7.9
+  ],
+  [
+   "german red steam brew",
+   7.9
+  ],
+  [
+   "imperial stout steam brew",
+   7.5
+  ],
+  [
+   "session ipa steam brew",
+   4.9
+  ],
+  [
+   "summer ale steam brew",
+   5.1
+  ]
+ ],
  "strong": [],
  "strong-beer": [],
+ "super-bock": [
+  [
+   "ble 6x25cl bier.super bock 5.2 super bock, unicer",
+   5.2
+  ]
+ ],
  "t": [],
  "t-ij": [],
  "texels": [
@@ -533,8 +563,15 @@
  "to": [],
  "to-l": [],
  "tripel": [],
+ "tripel-bier": [],
  "tripel-fourchette": [],
  "tripel-kanunnik": [],
+ "tsingtao": [
+  [
+   "draft tsingtao, 青岛啤酒",
+   3.1
+  ]
+ ],
  "two": [],
  "two-chefs": [],
  "ubr": [],
@@ -552,7 +589,11 @@
  "vandestreek-broeders": [],
  "vandestreek-ipa": [],
  "vandestreek-turf": [],
+ "verborgen": [],
+ "verborgen-verlangen": [],
+ "waterloo-tripel": [],
  "whiplash": [],
  "whiplash-bone": [],
+ "witbier": [],
  "ywiec": []
 }
