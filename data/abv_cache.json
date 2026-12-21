@@ -68,6 +68,7 @@
    11.76
   ]
  ],
+ "bush": [],
  "bush-triple": [],
  "chimay": [],
  "chimay-blond": [],
@@ -583,6 +584,7 @@
  "texels-wit": [],
  "to": [],
  "to-l": [],
+ "tongerlo-blond": [],
  "tongerlo-tripel": [],
  "tripel": [],
  "tripel-bier": [],
@@ -613,6 +615,7 @@
  "vandestreek-turf": [],
  "verborgen": [],
  "verborgen-verlangen": [],
+ "vonkenregen": [],
  "waterloo": [],
  "waterloo-tripel": [],
  "whiplash": [],
@@ -621,5 +624,6 @@
  "ywiec": [],
  "zwenkende": [],
  "zwenkende-zweefmolen": [],
- "zwoele": []
+ "zwoele": [],
+ "zwoele-zomernacht": []
 }
