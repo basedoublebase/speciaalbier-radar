@@ -188,6 +188,16 @@
    4.0
   ]
  ],
+ "la-goudale": [
+  [
+   "g de goudale grand cru la goudale",
+   7.9
+  ],
+  [
+   "la goudale ipa la goudale",
+   7.2
+  ]
+ ],
  "lander": [],
  "lander-br": [],
  "leffe": [
@@ -369,6 +379,7 @@
   ]
  ],
  "leffe-winterbier": [],
+ "leffe-zomer": [],
  "lefort": [],
  "lefort-dubbel": [],
  "lefort-tripel": [],
@@ -425,6 +436,7 @@
  "paix": [],
  "paix-dieu": [],
  "papa": [],
+ "papa-quadrupel": [],
  "patronus": [
   [
    "weissbier-radler grapefrucht patronus",
@@ -616,6 +628,7 @@
  "uiltje-ipa": [],
  "uiltje-juicy": [],
  "uiltje-ouwe": [],
+ "us": [],
  "val": [],
  "val-dieu": [],
  "vandestreek": [],
@@ -624,8 +637,11 @@
  "vandestreek-turf": [],
  "verborgen": [],
  "verborgen-verlangen": [],
+ "victoria": [],
  "vonkenregen": [],
  "vonkenregen-blond": [],
+ "warka": [],
+ "warka-strong": [],
  "waterloo": [],
  "waterloo-tripel": [],
  "whiplash": [],
